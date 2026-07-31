@@ -5,3 +5,4 @@
 - 2026-07-25: add CI workflow
 - 2026-07-28: improve error handling in deploy script
 - 2026-07-28: update contract compiler
+- 2026-07-31: configure hardhat network
