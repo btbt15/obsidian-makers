@@ -8,3 +8,4 @@
 - 2026-07-31: configure hardhat network
 - 2026-07-31: tweak gas limits in config
 - 2026-08-08: update license headers
+- 2026-08-08: improve error handling in deploy script
