@@ -7,3 +7,4 @@
 - 2026-07-28: update contract compiler
 - 2026-07-31: configure hardhat network
 - 2026-07-31: tweak gas limits in config
+- 2026-08-08: update license headers
